@@ -15,5 +15,3 @@ The screenshots below show the full detection flow from the Windows endpoint to 
 ![Wazuh Threat Hunting 4625 Detection](screenshots/04-wazuh-threat-hunting-4625.png)
 
 ![Wazuh Event 4625 Details](screenshots/05-wazuh-event-4625-details.png)
-
-![Wazuh Rule 60122 Logon Failure](screenshots/06-wazuh-rule-60122-logon-failure.png)
